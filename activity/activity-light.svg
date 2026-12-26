@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" role="img" aria-labelledby="t d">
+<title id="t">Commits por semana y lenguaje en los últimos 12 meses</title>
+<desc id="d">403 commits en 30 de 52 semanas, en 18 repositorios. HTML: 259, Vue: 57, Python: 40, TypeScript: 16, JavaScript: 11, Otros: 20</desc>
+<style>
+text{font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;}
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:grow .8s cubic-bezier(.2,.7,.2,1) both;}
+@keyframes grow{from{transform:scaleY(0);}}
+@media (prefers-reduced-motion:reduce){.bar{animation:none;}}
+</style>
+<rect x=".5" y=".5" width="879" height="339" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="24" y="38" font-size="16" font-weight="600" fill="#1f2328">Commits por semana y lenguaje</text>
+<text x="856" y="38" font-size="12" text-anchor="end" fill="#59636e">Últimos 12 meses</text>
+<text x="24" y="58" font-size="12" fill="#59636e">Generado a diario por mi pipeline: API de GitHub → Python → SVG · actualizado el 26 dic 2026</text>
+<rect x="24.0" y="74" width="199.0" height="58" rx="8" fill="#f6f8fa"/>
+<text x="38.0" y="96" font-size="12" fill="#59636e">Commits</text>
+<text x="38.0" y="121" font-size="20" font-weight="600" fill="#1f2328">403</text>
+<rect x="235.0" y="74" width="199.0" height="58" rx="8" fill="#f6f8fa"/>
+<text x="249.0" y="96" font-size="12" fill="#59636e">Semanas activas</text>
+<text x="249.0" y="121" font-size="20" font-weight="600" fill="#1f2328">30 / 52</text>
+<rect x="446.0" y="74" width="199.0" height="58" rx="8" fill="#f6f8fa"/>
+<text x="460.0" y="96" font-size="12" fill="#59636e">Racha más larga</text>
+<text x="460.0" y="121" font-size="20" font-weight="600" fill="#1f2328">12 semanas</text>
+<rect x="657.0" y="74" width="199.0" height="58" rx="8" fill="#f6f8fa"/>
+<text x="671.0" y="96" font-size="12" fill="#59636e">Repositorios</text>
+<text x="671.0" y="121" font-size="20" font-weight="600" fill="#1f2328">18</text>
+<rect x="24" y="151" width="10" height="10" rx="2" fill="#2a78d6"/>
+<text x="40" y="160" font-size="12" fill="#59636e">HTML <tspan fill="#1f2328" font-weight="600">259</tspan></text>
+<rect x="110.8" y="151" width="10" height="10" rx="2" fill="#eb6834"/>
+<text x="126.8" y="160" font-size="12" fill="#59636e">Vue <tspan fill="#1f2328" font-weight="600">57</tspan></text>
+<rect x="184.39999999999998" y="151" width="10" height="10" rx="2" fill="#1baf7a"/>
+<text x="200.39999999999998" y="160" font-size="12" fill="#59636e">Python <tspan fill="#1f2328" font-weight="600">40</tspan></text>
+<rect x="277.79999999999995" y="151" width="10" height="10" rx="2" fill="#eda100"/>
+<text x="293.79999999999995" y="160" font-size="12" fill="#59636e">TypeScript <tspan fill="#1f2328" font-weight="600">16</tspan></text>
+<rect x="397.59999999999997" y="151" width="10" height="10" rx="2" fill="#e87ba4"/>
+<text x="413.59999999999997" y="160" font-size="12" fill="#59636e">JavaScript <tspan fill="#1f2328" font-weight="600">11</tspan></text>
+<rect x="517.4" y="151" width="10" height="10" rx="2" fill="#afb8c1"/>
+<text x="533.4" y="160" font-size="12" fill="#59636e">Otros <tspan fill="#1f2328" font-weight="600">20</tspan></text>
+<line x1="56" x2="856" y1="300.0" y2="300.0" stroke="#d1d9e0"/>
+<text x="48" y="304.0" font-size="11" text-anchor="end" fill="#818b98">0</text>
+<line x1="56" x2="856" y1="271.5" y2="271.5" stroke="#eff2f5"/>
+<text x="48" y="275.5" font-size="11" text-anchor="end" fill="#818b98">20</text>
+<line x1="56" x2="856" y1="243.0" y2="243.0" stroke="#eff2f5"/>
+<text x="48" y="247.0" font-size="11" text-anchor="end" fill="#818b98">40</text>
+<line x1="56" x2="856" y1="214.5" y2="214.5" stroke="#eff2f5"/>
+<text x="48" y="218.5" font-size="11" text-anchor="end" fill="#818b98">60</text>
+<line x1="56" x2="856" y1="186.0" y2="186.0" stroke="#eff2f5"/>
+<text x="48" y="190.0" font-size="11" text-anchor="end" fill="#818b98">80</text>
+<g class="bar" style="animation-delay:72ms"><path d="M120.2,300.0V298.7A3,3 0 0 1 123.2,295.7H127.2A3,3 0 0 1 130.2,298.7V300.0Z" fill="#e87ba4"/></g>
+<g class="bar" style="animation-delay:90ms"><path d="M135.6,300.0V295.9A3,3 0 0 1 138.6,292.9H142.6A3,3 0 0 1 145.6,295.9V300.0Z" fill="#eb6834"/></g>
+<g class="bar" style="animation-delay:108ms"><rect x="151.0" y="294.9" width="10" height="5.1" fill="#eb6834"/><path d="M151.0,292.9V290.2A3,3 0 0 1 154.0,287.2H158.0A3,3 0 0 1 161.0,290.2V292.9Z" fill="#1baf7a"/></g>
+<g class="bar" style="animation-delay:144ms"><path d="M181.8,300.0V300.0A1.425,1.425 0 0 1 183.2,298.6H190.3A1.425,1.425 0 0 1 191.8,300.0V300.0Z" fill="#eb6834"/></g>
+<g class="bar" style="animation-delay:306ms"><rect x="320.2" y="284.9" width="10" height="15.1" fill="#2a78d6"/><path d="M320.2,282.9V282.9A2.85,2.85 0 0 1 323.1,280.0H327.4A2.85,2.85 0 0 1 330.2,282.9V282.9Z" fill="#afb8c1"/></g>
+<g class="bar" style="animation-delay:324ms"><rect x="335.6" y="282.1" width="10" height="17.9" fill="#2a78d6"/><path d="M335.6,280.1V280.1A2.85,2.85 0 0 1 338.5,277.2H342.8A2.85,2.85 0 0 1 345.6,280.1V280.1Z" fill="#afb8c1"/></g>
+<g class="bar" style="animation-delay:342ms"><path d="M351.0,300.0V283.1A3,3 0 0 1 354.0,280.1H358.0A3,3 0 0 1 361.0,283.1V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:360ms"><path d="M366.4,300.0V213.2A3,3 0 0 1 369.4,210.2H373.4A3,3 0 0 1 376.4,213.2V300.0Z" fill="#2a78d6"/></g>
+<text x="371.4" y="204.2" font-size="11" text-anchor="middle" fill="#59636e">63</text>
+<g class="bar" style="animation-delay:378ms"><path d="M381.8,300.0V300.0A1.425,1.425 0 0 1 383.2,298.6H390.3A1.425,1.425 0 0 1 391.8,300.0V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:396ms"><path d="M397.2,300.0V300.0A2.85,2.85 0 0 1 400.0,297.1H404.3A2.85,2.85 0 0 1 407.2,300.0V300.0Z" fill="#eb6834"/></g>
+<g class="bar" style="animation-delay:432ms"><path d="M427.9,300.0V290.2A3,3 0 0 1 430.9,287.2H434.9A3,3 0 0 1 437.9,290.2V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:450ms"><path d="M443.3,300.0V300.0A1.425,1.425 0 0 1 444.7,298.6H451.9A1.425,1.425 0 0 1 453.3,300.0V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:468ms"><path d="M458.7,300.0V284.5A3,3 0 0 1 461.7,281.5H465.7A3,3 0 0 1 468.7,284.5V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:486ms"><path d="M474.1,300.0V295.9A3,3 0 0 1 477.1,292.9H481.1A3,3 0 0 1 484.1,295.9V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:504ms"><rect x="489.5" y="279.2" width="10" height="20.8" fill="#2a78d6"/><path d="M489.5,277.2V261.7A3,3 0 0 1 492.5,258.7H496.5A3,3 0 0 1 499.5,261.7V277.2Z" fill="#eb6834"/></g>
+<g class="bar" style="animation-delay:522ms"><path d="M504.8,300.0V278.8A3,3 0 0 1 507.8,275.8H511.8A3,3 0 0 1 514.8,278.8V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:540ms"><rect x="520.2" y="284.9" width="10" height="15.1" fill="#2a78d6"/><rect x="520.2" y="263.5" width="10" height="19.4" fill="#eb6834"/><rect x="520.2" y="227.9" width="10" height="33.6" fill="#1baf7a"/><path d="M520.2,225.9V225.9A2.85,2.85 0 0 1 523.1,223.0H527.4A2.85,2.85 0 0 1 530.2,225.9V225.9Z" fill="#e87ba4"/></g>
+<g class="bar" style="animation-delay:558ms"><rect x="535.6" y="296.3" width="10" height="3.7" fill="#2a78d6"/><rect x="535.6" y="284.9" width="10" height="9.4" fill="#eb6834"/><path d="M535.6,282.9V266.0A3,3 0 0 1 538.6,263.0H542.6A3,3 0 0 1 545.6,266.0V282.9Z" fill="#eda100"/></g>
+<g class="bar" style="animation-delay:576ms"><rect x="551.0" y="262.1" width="10" height="37.9" fill="#2a78d6"/><rect x="551.0" y="253.6" width="10" height="6.6" fill="#e87ba4"/><path d="M551.0,251.6V251.6A1.425,1.425 0 0 1 552.4,250.1H559.6A1.425,1.425 0 0 1 561.0,251.6V251.6Z" fill="#afb8c1"/></g>
+<g class="bar" style="animation-delay:594ms"><rect x="566.4" y="279.2" width="10" height="20.8" fill="#2a78d6"/><rect x="566.4" y="276.2" width="10" height="1.0" fill="#eb6834"/><rect x="566.4" y="266.4" width="10" height="8.0" fill="#1baf7a"/><path d="M566.4,264.4V264.4A2.85,2.85 0 0 1 569.2,261.5H573.5A2.85,2.85 0 0 1 576.4,264.4V264.4Z" fill="#eda100"/></g>
+<g class="bar" style="animation-delay:612ms"><path d="M581.8,300.0V300.0A2.85,2.85 0 0 1 584.6,297.1H588.9A2.85,2.85 0 0 1 591.8,300.0V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:630ms"><path d="M597.2,300.0V297.3A3,3 0 0 1 600.2,294.3H604.2A3,3 0 0 1 607.2,297.3V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:684ms"><path d="M643.3,300.0V288.8A3,3 0 0 1 646.3,285.8H650.3A3,3 0 0 1 653.3,288.8V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:720ms"><path d="M674.1,300.0V293.0A3,3 0 0 1 677.1,290.0H681.1A3,3 0 0 1 684.1,293.0V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:756ms"><path d="M704.8,300.0V300.0A1.425,1.425 0 0 1 706.3,298.6H713.4A1.425,1.425 0 0 1 714.8,300.0V300.0Z" fill="#2a78d6"/></g>
+<g class="bar" style="animation-delay:792ms"><path d="M735.6,300.0V293.0A3,3 0 0 1 738.6,290.0H742.6A3,3 0 0 1 745.6,293.0V300.0Z" fill="#afb8c1"/></g>
+<g class="bar" style="animation-delay:810ms"><rect x="751.0" y="296.3" width="10" height="3.7" fill="#1baf7a"/><path d="M751.0,294.3V287.3A3,3 0 0 1 754.0,284.3H758.0A3,3 0 0 1 761.0,287.3V294.3Z" fill="#afb8c1"/></g>
+<g class="bar" style="animation-delay:828ms"><rect x="766.4" y="299.0" width="10" height="1.0" fill="#2a78d6"/><path d="M766.4,298.6V298.6A1.425,1.425 0 0 1 767.8,297.1H775.0A1.425,1.425 0 0 1 776.4,298.6V298.6Z" fill="#afb8c1"/></g>
+<g class="bar" style="animation-delay:846ms"><rect x="781.8" y="293.4" width="10" height="6.6" fill="#2a78d6"/><path d="M781.8,291.4V285.9A3,3 0 0 1 784.8,282.9H788.8A3,3 0 0 1 791.8,285.9V291.4Z" fill="#eb6834"/></g>
+<g class="bar" style="animation-delay:882ms"><path d="M812.5,300.0V298.7A3,3 0 0 1 815.5,295.7H819.5A3,3 0 0 1 822.5,298.7V300.0Z" fill="#2a78d6"/></g>
+<text x="79.1" y="320" font-size="11" text-anchor="middle" fill="#818b98">ene 2026</text>
+<text x="140.6" y="320" font-size="11" text-anchor="middle" fill="#818b98">feb</text>
+<text x="202.2" y="320" font-size="11" text-anchor="middle" fill="#818b98">mar</text>
+<text x="279.1" y="320" font-size="11" text-anchor="middle" fill="#818b98">abr</text>
+<text x="340.6" y="320" font-size="11" text-anchor="middle" fill="#818b98">may</text>
+<text x="402.2" y="320" font-size="11" text-anchor="middle" fill="#818b98">jun</text>
+<text x="479.1" y="320" font-size="11" text-anchor="middle" fill="#818b98">jul</text>
+<text x="540.6" y="320" font-size="11" text-anchor="middle" fill="#818b98">ago</text>
+<text x="617.5" y="320" font-size="11" text-anchor="middle" fill="#818b98">sep</text>
+<text x="679.1" y="320" font-size="11" text-anchor="middle" fill="#818b98">oct</text>
+<text x="740.6" y="320" font-size="11" text-anchor="middle" fill="#818b98">nov</text>
+<text x="817.5" y="320" font-size="11" text-anchor="middle" fill="#818b98">dic</text>
+</svg>
